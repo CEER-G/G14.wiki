@@ -4,4 +4,4 @@
 | -- | ------ | ----- | ------- | -------- | ------ |
 |1|Khushi Gadad|Electrical and Communication|Dancing and Singing|Gadag|<img src="https://github.com/CEER-G/G14/blob/main/IMG-20230427-WA0006.jpg" width="300" height="200">|
 |2|Sanjana Biradar|Computer Science|Dancing and Reading Novels|Bijapur|
-|3|Prem Vhankhande|Computer Science|Playing Cricket|
+|3|Prem Vhankhande|Computer Science|Playing Cricket|Athani|
