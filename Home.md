@@ -1,3 +1,10 @@
-## Welcome To Group G14 Repository
+# Welcome To Group G14 Repository
 ## CHALK DISPENSING MACHINE
-## MENTOR : Prof. KUNJAN SHINDE 
+###  MENTOR : Prof. KUNJAN SHINDE 
+
+ *  KHUSHI R GADAD
+ *  PREM A VHANKHANDE
+ *  SANJANA S BIRADAR
+ 
+ 
+
